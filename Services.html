@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United Solutions | Home</title>
+    <link rel="stylesheet" href="Services.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <h1 class="site-title">UNITED SOLUTIONS</h1>
+</nav>
+
+<!-- Slide-out Menu -->
+<div id="sideMenu" class="side-menu">
+    <a href="#" class="close-btn" onclick="toggleMenu()">×</a>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="Pictures/Services%20Headline.png" alt="Welcome to United Solutions">
+</section>
+
+<!-- Lower Section -->
+<section class="credit-section">
+    <h3>Your Credit Repair Ally</h3>
+
+    <div class="credit-block">
+        <img src="Pictures/credit repair.jpg" alt="Credit Score" class="credit-image">
+        <div class="credit-text">
+            <h4>Identify & Review</h4>
+            <p>We start by carefully analyzing your credit reports from all three major bureaus to spot inaccurate, unverifiable, or outdated items such as late payments, charge-offs, and collections.</p>
+        </div>
+    </div>
+
+    <div class="credit-block">
+        <img src="" alt="" class="credit-image">
+        <div class="credit-text">
+            <h4>Dispute & Remove</h4>
+            <p>Our specialists work directly with credit bureaus and creditors to challenge and remove the harmful items that shouldn’t be there, giving your credit profile a fair, accurate foundation.</p>
+        </div>
+    </div>
+
+    <div class="credit-block">
+        <img src="Pictures/credit%20repair%2002.jpg" alt="Credit Score" class="credit-image">
+        <div class="credit-text">
+            <h4>Rebuild Positive Credit</h4>
+            <p>After cleanup, we guide you in rebuilding strong credit through proven methods: establishing positive trade lines, improving credit utilization, and building consistent payment habits.</p>
+        </div>
+    </div>
+
+    <div class="credit-block">
+        <img src="" alt="" class="credit-image">
+        <div class="credit-text">
+            <h4>Personalized Strategy</h4>
+            <p>Every situation is unique — we create a tailored plan that aligns with your goals, whether it’s improving your score for a mortgage, car loan, or long-term financial growth.</p>
+        </div>
+    </div>
+
+    <div class="credit-block">
+        <img src="Pictures/markus-winkler-XVOdewJdmEs-unsplash.jpg" alt="Credit Score" class="credit-image">
+        <div class="credit-text">
+            <h4>Lasting Confidence</h4>
+            <p>Credit repair isn’t just about removing negatives — it’s about restoring your confidence, protecting your progress, and setting you up for lasting financial success.</p>
+        </div>
+    </div>
+
+    </div>
+</section>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("sideMenu").classList.toggle("open");
+    }
+</script>
+
+</body>
+</html>
